@@ -15,3 +15,19 @@ I enjoy learning new technologies, building projects, and improving my problem-s
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub, VS Code
 - **Currently Learning:** Data Structures & Algorithms in Java, Open Source Development
+## 🚀 My Projects
+
+### 1. SkillConnect
+A full-stack web platform connecting customers with skilled workers.
+- **Tech Stack:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB
+- **Features:** Worker profiles, bookings, ratings, chat and smart booking.
+
+### 2. StudyMate-AI
+An AI-powered study assistant that helps students learn from PDF documents.
+- **Tech Stack:** Python, Flask, Transformers, FLAN-T5
+- **Features:** PDF uploads, automatic notes, quizzes and flashcards.
+
+### 3. Smart CCTV Surveillance
+An AI-powered surveillance system for real-time monitoring and security.
+- **Tech Stack:** Python, OpenCV, Flask
+- **Features:** Person detection, fire and smoke detection, intrusion alerts, evidence capture and monitoring dashboard.
