@@ -31,3 +31,15 @@ An AI-powered study assistant that helps students learn from PDF documents.
 An AI-powered surveillance system for real-time monitoring and security.
 - **Tech Stack:** Python, OpenCV, Flask
 - **Features:** Person detection, fire and smoke detection, intrusion alerts, evidence capture and monitoring dashboard.
+
+  ## 🌱 Currently Working On
+- Improving problem-solving skills with Java.
+- Practicing Data Structures and Algorithms.
+- Exploring Open Source Contributions.
+- Preparing for GSoC 2027.
+
+## 🤝 Connect With Me
+- GitHub: [@janhavi-devhub](https://github.com/janhavi-devhub)
+
+---
+⭐ Thanks for visiting my profile!
